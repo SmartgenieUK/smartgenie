@@ -15,12 +15,15 @@ The smartgenie marketplace: one place for every SmartGenie product's Claude Code
 
 ## Already added SmartgenieUK/devgenie before?
 
-`/plugin marketplace add SmartgenieUK/smartgenie` then fails with "Cannot add marketplace "smartgenie": its source doesn't match its extraKnownMarketplaces entry". Switch without reinstalling, so DevGenie keeps its settings and sign-in:
+Remove the old marketplace, then add this one and reinstall:
 
-1. Open your Claude Code user settings: `~/.claude/settings.json` (Windows: `%USERPROFILE%\.claude\settings.json`).
-2. Under `extraKnownMarketplaces` → `smartgenie` → `source`, change `"repo": "SmartgenieUK/devgenie"` to `"repo": "SmartgenieUK/smartgenie"` and save.
-3. Run `/plugin marketplace add SmartgenieUK/smartgenie`. DevGenie stays installed; Claude Code may say some changes arrive with the next version.
+```
+/plugin marketplace remove smartgenie
+/plugin marketplace add SmartgenieUK/smartgenie
+/plugin install devgenie@smartgenie
+/plugin install cookie-consent@smartgenie
+```
 
-Do not remove the old marketplace instead: `/plugin marketplace remove` uninstalls DevGenie and deletes its saved data.
+Removing the old marketplace uninstalls DevGenie, so sign in again after reinstalling.
 
 More at https://www.smartgenie.co.uk/plugins. Support: support@smartgenie.co.uk.
