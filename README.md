@@ -26,4 +26,6 @@ Remove the old marketplace, then add this one and reinstall:
 
 Removing the old marketplace uninstalls DevGenie, so sign in again after reinstalling.
 
+If `remove` says the marketplace is not found and `add` still fails with "its source doesn't match its extraKnownMarketplaces entry", open `~/.claude/settings.json` (Windows: `%USERPROFILE%\.claude\settings.json`), delete the `smartgenie` entry under `extraKnownMarketplaces`, save, and run the add again.
+
 More at https://www.smartgenie.co.uk/plugins. Support: support@smartgenie.co.uk.
