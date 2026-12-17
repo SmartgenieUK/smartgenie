@@ -12,7 +12,7 @@
       "name": "devgenie",
       "source": {
         "source": "git-subdir",
-        "url": "SmartgenieUK/devgenie",
+        "url": "https://github.com/SmartgenieUK/devgenie.git",
         "path": "plugins/devgenie"
       },
       "displayName": "DevGenie",
