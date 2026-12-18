@@ -21,6 +21,10 @@ Keep the site's saved banner in `smartconsent.json` in the project root.
    Use only keys returned by `get_banner_settings` in `banner` or `defaults`, plus `language`, `languages` and
    `logo`, which `update_banner` also takes. Dark-mode colours go under `themeDark`, with the same keys as `theme`.
    Never invent keys. If the requested setting is not among these, say so. Show the diff before saving the file.
+   If the site is on the Free plan and the developer asks for a Pro setting, such as a logo, do not save it.
+   Call `get_pro_upgrade` with that site ID and show its links.
+   A logo needs `src`, an https image address, and `alt`, a short description of the image, and nothing else.
+   <!-- Free-plan Pro and logo lines SIGNED OFF by the owner, 18 Dec 2026 (plugin 1.0.2). -->
 4. **Save the banner.** Call `update_banner` with that site ID and the whole file's JSON object as `banner`.
    This replaces the whole saved banner. A setting left out is no longer saved; it can come from the site's
    code, the banner language or the defaults. Show any refusal sentence exactly as given. If it refuses only a
