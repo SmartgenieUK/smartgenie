@@ -10,6 +10,7 @@ wording, and read your cookie scans.
 - **The add-cookie-banner skill.** Ask "add a cookie banner to this site". Claude finds your site, gets the install
   change for your platform, adds it to your project, asks you to deploy, then checks the banner is live.
 - **The customise-banner skill.** Ask to change the banner's look or wording. Claude keeps the settings in `smartconsent.json`, shows the diff and saves the banner for your site.
+- **The list-features skill.** Type `/list-features`, or ask how it compares with another cookie banner. Claude shows every free and Pro feature and offers to install.
 
 You need a SmartGenie Cookie Consent account: get one free at https://www.smartgenie.co.uk/smartconsent ("Install free").
 
