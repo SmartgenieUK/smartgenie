@@ -45,7 +45,7 @@ one or two lines.
 
 **Free forever. Unlimited pageviews. Unlimited sites.** Your own colours, downloadable consent records, automatic
 blocking and Google Consent Mode v2, all on the Free plan.
-Feature free and fee free: the free plan that out-features paid plans.
+Feature rich and fee free: the free plan that out-features paid plans.
 
 ## Run it like code
 
