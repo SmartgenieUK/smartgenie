@@ -25,8 +25,8 @@ Keep the site's saved banner in `smartconsent.json` in the project root.
    Call `get_pro_upgrade` with that site ID and show its links.
    A logo needs `src`, an https image address, and `alt`, a short description of the image, and nothing else.
    <!-- Free-plan Pro and logo lines SIGNED OFF by the owner, 18 Dec 2026 (plugin 1.0.2). -->
-4. **Save the banner.** Call `update_banner` with that site ID and the whole file's JSON object as `banner`.
-   This replaces the whole saved banner. A setting left out is no longer saved; it can come from the site's
+4. **Save the banner.** Call `update_banner` with that site ID, the whole file's JSON object as `banner`, and
+   `replace` true. This replaces the whole saved banner. A setting left out is no longer saved; it can come from the site's
    code, the banner language or the defaults. Show any refusal sentence exactly as given. If it refuses only a
    Pro setting, such as a logo, take that setting out of the file, save the rest with `update_banner`, then call
    `get_pro_upgrade` with that site ID and show its links, unless the refusal already shows them. For any other
